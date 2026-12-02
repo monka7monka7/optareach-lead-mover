@@ -1,0 +1,35 @@
+{
+  "name": "optareach-lead-mover",
+  "version": "1.0.0",
+  "description": "Open-source optareach lead list mover built around the OptaReach public API.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@types/node": "^18.19.130",
+    "axios": "^0.21.1",
+    "dotenv": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^27.0.0",
+    "jest": "^27.4.3",
+    "ts-jest": "^27.0.0",
+    "typescript": "^4.5.5"
+  },
+  "keywords": [
+    "optareach",
+    "api",
+    "prospecting",
+    "multi-platform",
+    "prospects",
+    "typescript",
+    "lead",
+    "list",
+    "mover"
+  ],
+  "author": "[Your Name]",
+  "license": "MIT"
+}
